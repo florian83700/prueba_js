@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es-do">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicación de Programación Web - JavaScript</title>
+    <link rel="stylesheet" href="./assets/css/style_carrito.css">
+</head>
+<body>
+    <header>
+        <h1>Carrito de compra falso</h1>
+    </header>
+    <main>
+        <div class="addNewProductForm">
+            <form id="AddNewProduct">
+                <h2>Agregar un nuevo producto</h2>
+                <div class="row">
+                    <label for="product_name">Nombre del producto: *</label>
+                    <input type="text" id="product_name" name="product_name" required placeholder="Nombre del producto"/>
+                </div>
+                <div class="row">
+                    <label for="product_price">Precio del producto: *</label>
+                    <input type="number" step="0.01" id="product_price" name="product_price" required />
+                </div>
+                <div class="row">
+                    <label for="product_quantity">Cantidad del producto: *</label>
+                    <input type="number" id="product_quantity" name="product_quantity" required/>
+                </div>
+                <div class="row">
+                    <label for="product_image">Imagen del producto: *</label>
+                    <input type="text" id="product_image" name="product_image" required placeholder="https://url_image"/>
+                </div>
+                <div class="row">
+                    <button type="submit" id="addNewProductSubmit" >Agregar un nuevo producto</button>
+                </div>
+            </form>
+        </div>
+        <div class="store" id="store"></div>
+        
+        <div id="cart">
+            <ul id="cartItems"></ul>
+            <p class="total" id="total">Total: $0</p>
+        </div>
+    </main>
+    <footer>
+        <p>Copyright &copy;2025 - <a href="https://florianmartinezcv.com/">Florian Martinez </a> - Todos los derechos reservados</p>
+    </footer>
+    <script src="./assets/js/js_carrito.js"></script>
+</body>
+</html>
